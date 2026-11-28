@@ -37,7 +37,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="/Users/nsec/programming/python/verstka/olya-frontend/blog-backend-master/venv39"
+VIRTUAL_ENV="/Users/nsec/programming/python/verstka/blog-backend-master/venv39"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

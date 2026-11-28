@@ -29,7 +29,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/nsec/programming/python/verstka/olya-frontend/blog-backend-master/venv39"
+set -gx VIRTUAL_ENV "/Users/nsec/programming/python/verstka/blog-backend-master/venv39"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH
